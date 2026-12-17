@@ -1,0 +1,12 @@
+{
+  "name": "pm-accelerator-weather-app",
+  "private": true,
+  "scripts": {
+    "install:all": "python -m pip install -r server/requirements.txt && npm --prefix client install",
+    "dev:server": "python -m server.run --reload",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "python -m server.run --host 0.0.0.0",
+    "test": "python -m pytest server/test_main.py -q"
+  }
+}
